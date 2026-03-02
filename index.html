@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Greeting App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="animation-container"></div>
+    
+    <main class="app-container">
+        <header class="header">
+            <h1 class="title">Welcome</h1>
+        </header>
+
+        <div class="card">
+            <label for="nameInput" class="label">Enter Your Name</label>
+            <input type="text" id="nameInput" class="input" placeholder="Type your name here" autocomplete="off">
+            <button id="greetBtn" class="btn">Greet</button>
+            <div id="greetingDisplay" class="greeting-display"></div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
